@@ -185,7 +185,7 @@ elif temp != "N/A" and temp <= 32:
  flag = " FREEZING"
 
 return f"{flag} | {temp}°F, Wind {wind} mph (Gusts {gusts}), Precip {precip}\""
-except Exception:
+Exception:
   return "Weather unavailable"
 
 @st.cache_data(ttl=180)
