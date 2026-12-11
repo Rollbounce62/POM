@@ -180,9 +180,9 @@ flag = " Calm"
 if wind >= 15 or gusts >= 22:
  flag = " HIGH WIND"
 elif precip > 0.01:
-flag = " RAIN / SNOW"
+ flag = " RAIN / SNOW"
 elif temp != "N/A" and temp <= 32:
-flag = " FREEZING"
+ flag = " FREEZING"
 
 return f"{flag} | {temp}°F, Wind {wind} mph (Gusts {gusts}), Precip {precip}\""
 except Exception:
