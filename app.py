@@ -698,7 +698,7 @@ notes_list.insert(
 "season_avg": p_avg,
 "best_window": p_win,
 "tendency": p_tend,
-"updated": datetime.now().strftime("%Y-%m-%d"),
+"updated":datetime.now().strftime("%Y-%m-%d"),
 },
 )
 save_notes(notes_list)
