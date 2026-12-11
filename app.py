@@ -82,7 +82,7 @@ return default
 
 def save_config(cfg):
  with open(CONFIG_FILE, "w") as f:
-json.dump(cfg, f, indent=2)
+  json.dump(cfg, f, indent=2)
 
 def load_trades():
 cols = [
