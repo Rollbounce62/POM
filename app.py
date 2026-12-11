@@ -169,7 +169,7 @@ params = {
 }
 try:
  r = requests.get(url, params=params, timeout=8)
-finally r.raise_for_status()
+finally: r.raise_for_status()
 cur = r.json().get("current", {})
 temp = cur.get("temperature_2m", "N/A")
 wind = cur.get("wind_speed_10m", 0)
