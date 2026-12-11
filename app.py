@@ -76,7 +76,7 @@ def load_config():
 "risk_profile": "Balanced (Medium Risk)",
 }
 if os.path.exists(CONFIG_FILE):
-with open(CONFIG_FILE, "r") as f:
+ with open(CONFIG_FILE, "r") as f:
 return {**default, **json.load(f)}
 return default
 
