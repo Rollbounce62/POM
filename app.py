@@ -493,7 +493,7 @@ st.divider()
 st.subheader("Pre-Trade Conviction & Weather Grader")
 c1, c2 = st.columns(2)
 with c1:
-mode = st.radio(
+mode =st.radio(
 "Market Category",
 ["Indoor Sport (NBA/NHL/NCAAB)", "Outdoor Sport (NFL/MLB/NCAAF)", "15-Min Contract"],
 horizontal=True,
