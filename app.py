@@ -81,7 +81,7 @@ if os.path.exists(CONFIG_FILE):
 return default
 
 def save_config(cfg):
-with open(CONFIG_FILE, "w") as f:
+ with open(CONFIG_FILE, "w") as f:
 json.dump(cfg, f, indent=2)
 
 def load_trades():
