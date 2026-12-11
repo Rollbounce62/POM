@@ -146,7 +146,7 @@ save_notes(starter_notes)
 return starter_notes
 
 def save_notes(notes):
-with open(NOTES_FILE, "w") as f:
+ with open(NOTES_FILE, "w") as f:
 json.dump(notes, f, indent=2)
 
 def kalshi_fee(contracts: int, price_cents: int, is_maker: bool = False) -> float:
