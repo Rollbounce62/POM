@@ -168,7 +168,7 @@ params = {
 "precipitation_unit": "inch",
 }
 try:
- r = requests.get(url, params=params, timeout=8)
+r = requests.get(url, params=params, timeout=8)
 r.raise_for_status()
 cur = r.json().get("current", {})
 temp = cur.get("temperature_2m", "N/A")
