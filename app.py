@@ -85,7 +85,7 @@ def save_config(cfg):
   json.dump(cfg, f, indent=2)
 
 def load_trades():
-cols = [
+ cols = [
 "Date",
 "Sport / Bucket",
 "Risk Tier",
