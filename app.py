@@ -110,7 +110,7 @@ def save_trades(df):
  df.to_csv(TRADES_FILE, index=False)
 
 def load_notes():
-if os.path.exists(NOTES_FILE):
+ if os.path.exists(NOTES_FILE):
 with open(NOTES_FILE, "r") as f:
 return json.load(f)
 starter_notes = [
