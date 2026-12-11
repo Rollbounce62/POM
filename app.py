@@ -185,8 +185,8 @@ elif temp != "N/A" and temp <= 32:
  flag = " FREEZING"
 
 return f"{flag} | {temp}°F, Wind {wind} mph (Gusts {gusts}), Precip {precip}\""
-except Exception:
-return "Weather unavailable"
+ except Exception:
+  return "Weather unavailable"
 
 @st.cache_data(ttl=180)
 def fetch_sport_slate(sport_key: str):
