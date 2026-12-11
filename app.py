@@ -178,7 +178,7 @@ precip = cur.get("precipitation", 0)
 
 flag = " Calm"
 if wind >= 15 or gusts >= 22:
-flag = " HIGH WIND"
+ flag = " HIGH WIND"
 elif precip > 0.01:
 flag = " RAIN / SNOW"
 elif temp != "N/A" and temp <= 32:
