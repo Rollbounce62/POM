@@ -77,7 +77,7 @@ def load_config():
 }
 if os.path.exists(CONFIG_FILE):
  with open(CONFIG_FILE, "r") as f:
-return {**default, **json.load(f)}
+ return {**default, **json.load(f)}
 return default
 
 def save_config(cfg):
