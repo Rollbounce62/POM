@@ -69,7 +69,7 @@ OUTDOOR_STADIUMS = {
 }
 
 def load_config():
-default = {
+  default = {
 "total_bankroll": 100.0,
 "sports_pct": 70,
 "short_pct": 30,
