@@ -527,7 +527,7 @@ else:
 st.error(" HIGH RISK / SKIP: Fails core filters. Pass or cap at 0.25U.")
 with tab4:
 st.subheader("Kalshi Fee, Scalp & Combo Calculator")
-calc_mode = st.radio("Calculator Mode", ["Single / 15-Min Scalp", "Multi-Leg Combo"], horizontal=True)
+calc_mode =st.radio("Calculator Mode", ["Single / 15-Min Scalp", "Multi-Leg Combo"], horizontal=True)
 if calc_mode == "Single / 15-Min Scalp":
 ca, cb, cc = st.columns(3)
 with ca:
