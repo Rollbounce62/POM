@@ -99,7 +99,7 @@ def load_trades():
 "Why / Notes",
 ]
 if os.path.exists(TRADES_FILE):
-df = pd.read_csv(TRADES_FILE)
+ df = pd.read_csv(TRADES_FILE)
 for c in cols:
 if c not in df.columns:
 df[c] = ""
