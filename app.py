@@ -147,10 +147,10 @@ return starter_notes
 
 def save_notes(notes):
  with open(NOTES_FILE, "w") as f:
-json.dump(notes, f, indent=2)
+  json.dump(notes, f, indent=2)
 
 def kalshi_fee(contracts: int, price_cents: int, is_maker: bool = False) -> float:
-if is_maker or contracts <= 0 or price_cents <= 0 or price_cents >= 100:
+ if is_maker or contracts <= 0 or price_cents <= 0 or price_cents >= 100:
 return 0.0
 p = price_cents / 100.0
 raw_fee = 0.07 * contracts * p * (1.0 - p)
