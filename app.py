@@ -158,7 +158,7 @@ return math.ceil(raw_fee * 100) / 100.0
 
 @st.cache_data(ttl=900)
 def fetch_stadium_weather(lat: float, lon: float):
-url = "https://open-meteo.com"
+ url = "https://open-meteo.com"
 params = {
 "latitude": lat,
 "longitude": lon,
