@@ -102,12 +102,12 @@ if os.path.exists(TRADES_FILE):
  df = pd.read_csv(TRADES_FILE)
 for c in cols:
  if c not in df.columns:
-df[c] = ""
+  df[c] = ""
 return df[cols]
 return pd.DataFrame(columns=cols)
 
 def save_trades(df):
-df.to_csv(TRADES_FILE, index=False)
+ df.to_csv(TRADES_FILE, index=False)
 
 def load_notes():
 if os.path.exists(NOTES_FILE):
