@@ -271,9 +271,9 @@ def fetch_sport_injuries(sport_key: str):
                         "Details": item.get("shortComment", ""),
                     }
                 )
-        return pd.DataFrame(rows)
-    except Exception as e:
-return pd.DataFrame({"Error": [f"Could not fetch {sport_key} injuries: {e}"]})
+return pd.DataFrame(rows)
+except Exception as e:
+    return pd.DataFrame({"Error": [f"Could not fetch {sport_key} injuries: {e}"]})
 @st.cache_data(ttl=120)
 def fetch_kalshi_markets(search_term: str = ""):
 url = "kalshi.com"
