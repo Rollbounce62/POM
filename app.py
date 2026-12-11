@@ -333,7 +333,7 @@ return df
 df["PRA"] = df["PTS"] + df["REB"] + df["AST"]
 df["OPP"] = df["MATCHUP"].apply(lambda x: x.split(" ")[-1])
 df["LOC"] = df["MATCHUP"].apply(lambda x: "Away" if "@" in x else "Home")
-  df["MIN_NUM"] = pd.to_numeric(df["MIN"], errors="coerce").fillna(0)
+  df["MIN_NUM"] =pd.to_numeric(df["MIN"], errors="coerce").fillna(0)
 return df
 except Exception:
 return pd.DataFrame()
