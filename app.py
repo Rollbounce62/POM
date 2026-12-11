@@ -607,7 +607,7 @@ b1.metric("Total Bankroll", f"${sp_bal + sh_bal:.2f}", f"{sp_pnl + sh_pnl:+.2f}"
 b2.metric("All-Sports Bucket (70%)", f"${sp_bal:.2f}", f"Low Risk 1U: ${low_u:.2f}")
 b3.metric("Med / High Risk Stakes", f"${med_u:.2f} / ${high_u:.2f}", "0.65U / 0.30U")
 b4.metric("15-Min Bucket (30%)", f"${sh_bal:.2f}", f"1U: ${sh_unit:.2f} | Stop: -${sh_unit*3:.2f}")
-today_str = datetime.now().strftime("%Y-%m-%d")
+today_str =datetime.now().strftime("%Y-%m-%d")
 if not trades_df.empty:
 today_sh_losses = len(
 trades_df[
